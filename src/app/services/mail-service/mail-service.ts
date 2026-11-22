@@ -1,10 +1,12 @@
 import { Injectable } from '@angular/core';
 
+declare const WEB3FORMS_ACCESS_KEY: string;
+
 @Injectable({
   providedIn: 'root',
 })
 export class MailService {
-private readonly accessKey = 'ff78a6ee-8f70-4ed2-b2ae-77ea986821d3';
+  private readonly accessKey = WEB3FORMS_ACCESS_KEY;
 
   sendEmail(formData: FormData): Promise<Response> {
     if (!this.accessKey.trim()) {
