@@ -9,7 +9,12 @@
       style="font-family: 'Buda', sans-serif"
     >
       Let’s Connect
-      <ng-icon name="lucideMessageCircle" size="32px" class="-translate-y-0.5" aria-hidden="true" />
+      <ng-icon
+        name="heroChatBubbleOvalLeftEllipsis"
+        size="32px"
+        class="-translate-y-0.5"
+        aria-hidden="true"
+      />
     </h1>
   </a>
   <form
@@ -115,7 +120,7 @@
           class="shadow-drop-green-animation h-14 gap-3 border bg-(--color-green) px-6 text-lg font-bold text-[#020617] hover:bg-(--color-green) hover:text-[#020617]"
         >
           {{ form().submitting() ? 'Sending...' : 'Send' }}
-          <ng-icon name="lucideSendHorizontal" size="24px" class="text-[24px]" aria-hidden="true" />
+          <ng-icon name="heroPaperAirplane" size="16px" class="text-[24px]" aria-hidden="true" />
         </button>
       </hlm-field>
     </hlm-field-group>

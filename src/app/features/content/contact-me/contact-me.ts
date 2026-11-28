@@ -17,9 +17,9 @@ import { email, form, FormField, FormRoot, required } from '@angular/forms/signa
 import { AbstractControl } from '@angular/forms';
 import { ErrorStateMatcher } from '@spartan-ng/brain/forms';
 import { NgIcon, provideIcons } from '@ng-icons/core';
-import { lucideMessageCircle, lucideSendHorizontal } from '@ng-icons/lucide';
 import { MailService } from '../../../services/mail-service/mail-service';
 import { MessageSentDialog } from './message-sent-dialog/message-sent-dialog';
+import { heroChatBubbleOvalLeftEllipsis, heroPaperAirplane } from '@ng-icons/heroicons/outline';
 
 @Component({
   selector: 'app-contact-me',
@@ -35,7 +35,7 @@ import { MessageSentDialog } from './message-sent-dialog/message-sent-dialog';
   ],
   providers: [
     { provide: ErrorStateMatcher, useExisting: forwardRef(() => ContactMe) },
-    provideIcons({ lucideMessageCircle, lucideSendHorizontal }),
+    provideIcons({ heroPaperAirplane, heroChatBubbleOvalLeftEllipsis }),
   ],
   templateUrl: './contact-me.html',
   styleUrl: './contact-me.css',

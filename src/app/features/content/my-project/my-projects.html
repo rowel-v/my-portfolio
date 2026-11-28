@@ -1,0 +1,11 @@
+<section id="featured-project" aria-labelledby="featured-project-title">
+  <a href="#featured-project" class="inline-block">
+    <app-header-label label="Featured Project" />
+  </a>
+
+  <article class="mt-8 grid grid-cols-1 gap-12 md:grid-cols-3 md:gap-8">
+    @for (project of myProjects; track $index) {
+      <app-project-showcase-card [project]="project" />
+    }
+  </article>
+</section>

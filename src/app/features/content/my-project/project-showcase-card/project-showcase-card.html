@@ -1,0 +1,51 @@
+<hlm-card
+  class="group relative mx-auto h-full w-full max-w-sm overflow-hidden rounded-2xl border border-border/70 bg-card pt-0 shadow-lg shadow-black/20 transition duration-300 hover:-translate-y-1 hover:shadow-xl motion-reduce:transition-none"
+>
+  <!--image-->
+  <section
+    aria-label="Project screenshots"
+    class="flex w-full snap-x snap-mandatory overflow-x-auto scroll-smooth [@media(hover:hover)_and_(pointer:fine)]:scrollbar-none [@media(hover:hover)_and_(pointer:fine)]:hover:scrollbar-thin [@media(hover:hover)_and_(pointer:fine)]:[&::-webkit-scrollbar]:h-0 [@media(hover:hover)_and_(pointer:fine)]:hover:[&::-webkit-scrollbar]:h-2"
+  >
+    @for (image of project().images; track image; let index = $index) {
+      <img
+        [src]="image"
+        [alt]="project().title + ' screenshot ' + (index + 1)"
+        class="h-full w-full min-w-full shrink-0 snap-start snap-always object-cover"
+      />
+    }
+  </section>
+
+  <hlm-card-header>
+    <h3 hlmCardTitle class="text-lg font-semibold tracking-tight sm:text-xl">
+      {{ project().title }}
+    </h3>
+    <div hlmCardAction>
+      <span hlmBadge variant="secondary" class="uppercase">
+        {{ project().category }}
+      </span>
+    </div>
+    <p hlmCardDescription class="col-span-2 w-full text-sm leading-relaxed">
+      {{ project().description }}
+    </p>
+  </hlm-card-header>
+
+  <!--tech stack-->
+  <div class="flex flex-wrap items-center gap-2 px-5 sm:px-6">
+    @for (techstack of project().techStack; track $index) {
+      <span hlmBadge variant="outline" class="p-3">{{ techstack }}</span>
+    }
+  </div>
+
+  <hlm-card-footer class="border-border/70 px-5 py-4 sm:px-6">
+    <a
+      hlmBtn
+      class="w-full justify-center"
+      [href]="project().link"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      Visit
+      <ng-icon name="heroArrowUpRightMini" aria-hidden="true" />
+    </a>
+  </hlm-card-footer>
+</hlm-card>

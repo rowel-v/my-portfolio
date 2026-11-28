@@ -2,12 +2,12 @@ import { ChangeDetectionStrategy, Component, input, output } from '@angular/core
 import { BrnDialogImports, type BrnDialogState } from '@spartan-ng/brain/dialog';
 import { HlmButtonImports } from '@spartan-ng/helm/button';
 import { NgIcon, provideIcons } from '@ng-icons/core';
-import { lucideCircleCheck } from '@ng-icons/lucide';
+import { heroCheck } from '@ng-icons/heroicons/outline';
 
 @Component({
   selector: 'app-message-sent-dialog',
   imports: [BrnDialogImports, HlmButtonImports, NgIcon],
-  providers: [provideIcons({ lucideCircleCheck })],
+  providers: [provideIcons({ heroCheck })],
   templateUrl: './message-sent-dialog.html',
   styleUrl: './message-sent-dialog.css',
   changeDetection: ChangeDetectionStrategy.OnPush,

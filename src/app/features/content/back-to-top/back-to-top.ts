@@ -1,12 +1,12 @@
 import { afterNextRender, ChangeDetectionStrategy, Component, signal } from '@angular/core';
 import { NgIcon, provideIcons } from '@ng-icons/core';
-import { lucideArrowUp } from '@ng-icons/lucide';
+import { heroArrowUp } from '@ng-icons/heroicons/outline';
 import { HlmButtonImports } from '@spartan-ng/helm/button';
 
 @Component({
   selector: 'app-back-to-top',
   imports: [HlmButtonImports, NgIcon],
-  providers: [provideIcons({ lucideArrowUp })],
+  providers: [provideIcons({ heroArrowUp })],
   templateUrl: './back-to-top.html',
   styleUrl: './back-to-top.css',
   changeDetection: ChangeDetectionStrategy.OnPush,

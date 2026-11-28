@@ -41,7 +41,7 @@
           aria-label="A note from me"
         >
           <ng-icon
-            name="lucideBadgeInfo"
+            name="heroInformationCircleSolid"
             size="50px"
             aria-hidden="true"
             color="var(--color-green)"
@@ -75,12 +75,12 @@
 
   <div class="">
     <img
-      ngSrc="/rowel-photo.jpg"
+      ngSrc="/rowel-photo2.jpg"
       width="1100"
       height="984"
       priority
       alt="Rowel Razonable"
-      class="mx-auto w-full max-w-60 rounded-lg object-cover shadow-[0_-18px_40px_-8px_rgba(34,197,94,0.6),18px_0_40px_-8px_rgba(221,0,49,0.6)] md:max-w-none"
+      class="mx-auto aspect-square w-full max-w-58 rounded-full object-cover shadow-[0_-18px_40px_-8px_rgba(34,197,94,0.6),18px_0_40px_-8px_rgba(221,0,49,0.6)] md:max-w-88"
     />
   </div>
 </section>
@@ -96,7 +96,7 @@
         [href]="'mailto:' + myContact.myEmail"
         class="gap-3 px-0 text-base sm:text-xl"
       >
-        <ng-icon name="lucideMail" size="24px" aria-hidden="true" color="var(--color-green)" />
+        <ng-icon name="heroEnvelopeSolid" size="24px" aria-hidden="true" />
         rowel.b.razonable@gmail.com
       </a>
 
@@ -108,7 +108,7 @@
         [href]="'tel:' + myContact.myPhoneNumber"
         class="gap-3 px-0 text-base sm:text-xl"
       >
-        <ng-icon name="lucidePhone" size="24px" aria-hidden="true" color="var(--color-green)" />
+        <ng-icon name="heroPhoneSolid" size="24px" aria-hidden="true" />
         09674 128 269
       </a>
     </div>
@@ -160,22 +160,20 @@
 <section aria-label="Portfolio highlights" class="pt-10">
   <div class="grid gap-4 pt-3 sm:grid-cols-3">
     <div class="shadow-drop-red-animation rounded-md border-border bg-card p-6">
-      <p class="text-3xl font-semibold tracking-tight text-card-foreground">01</p>
+      <p class="text-3xl font-semibold tracking-tight text-card-foreground">
+        {{ totalProjectsCompleted }}
+      </p>
       <p class="mt-2 text-sm text-muted-foreground">Completed Project</p>
     </div>
 
     <div class="shadow-drop-red-animation rounded-md border-border bg-card p-6">
       <p class="text-2xl font-semibold tracking-tight text-card-foreground">Full Stack</p>
-      <p class="mt-2 text-sm text-muted-foreground">
-        <span class="text-(--color-green)">Java</span>
-        &amp;
-        <span class="text-(--color-red)">Angular</span>
-      </p>
+      <p class="mt-2 text-sm text-muted-foreground">Java &amp; Angular</p>
     </div>
 
     <div class="shadow-drop-red-animation rounded-md border-border bg-card p-6">
       <p class="text-2xl font-semibold tracking-tight text-card-foreground">Open to Work</p>
-      <p class="mt-2 text-sm text-muted-foreground">Freelance & Entry-Level Roles</p>
+      <p class="mt-2 text-sm text-muted-foreground">Freelance & Junior-Level Roles</p>
     </div>
   </div>
 </section>
