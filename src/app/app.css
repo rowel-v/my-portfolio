@@ -1,4 +1,4 @@
-/* Starts the scroll animationwhen the appScrollReveal directive adds the class. */
+/* Starts the scroll animation when the appScrollReveal directive adds the class. */
 .scroll-reveal {
   animation: fade-up 1000ms ease-out;
 }

@@ -1,6 +1,7 @@
 import { ChangeDetectionStrategy, Component } from '@angular/core';
 import { HeaderLabel } from '../../../shared/header-label/header-label';
 import { TechStack } from '../../../shared/tech-stack/tech-stack';
+import { techStack } from './my-techstack-data';
 
 @Component({
   selector: 'app-my-techstack',
@@ -9,4 +10,6 @@ import { TechStack } from '../../../shared/tech-stack/tech-stack';
   styles: ``,
   changeDetection: ChangeDetectionStrategy.OnPush,
 })
-export class MyTechstack {}
+export class MyTechstack {
+  myTechStack = techStack;
+}

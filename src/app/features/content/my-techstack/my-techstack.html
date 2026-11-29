@@ -9,12 +9,9 @@
     >
       <h3 class="text-lg font-medium text-foreground sm:pt-3">Frontend</h3>
       <div class="flex flex-wrap gap-x-2 gap-y-1">
-        <app-tech-stack imageSrc="/tech-stack/frontend/html5-logo.svg" name="HTML" />
-        <app-tech-stack imageSrc="/tech-stack/frontend/tailwindcss-logo.svg" name="Tailwind CSS" />
-        <app-tech-stack imageSrc="/tech-stack/frontend/javascript-logo.svg" name="JavaScript" />
-        <app-tech-stack imageSrc="/tech-stack/frontend/typescript-logo.svg" name="TypeScript" />
-        <app-tech-stack imageSrc="/tech-stack/frontend/angular-logo.svg" name="Angular" />
-        <app-tech-stack imageSrc="/tech-stack/frontend/daisyUI-logo.svg" name="daisyUI" />
+        @for (frontend of myTechStack.frontend; track $index) {
+          <app-tech-stack [name]="frontend.name" [imageSrc]="frontend.image" />
+        }
       </div>
     </div>
 
@@ -23,11 +20,9 @@
     >
       <h3 class="text-lg font-medium text-foreground sm:pt-3">Backend &amp; Data</h3>
       <div class="flex flex-wrap gap-x-2 gap-y-1">
-        <app-tech-stack imageSrc="/tech-stack/backend/java-logo.svg" name="Java" />
-        <app-tech-stack imageSrc="/tech-stack/backend/springboot-logo.svg" name="Spring Boot" />
-        <app-tech-stack imageSrc="/tech-stack/backend/rest-api-logo.svg" name="REST API" />
-        <app-tech-stack imageSrc="/tech-stack/backend/postgresql-logo.svg" name="PostgreSQL" />
-        <app-tech-stack imageSrc="/tech-stack/backend/flyway-logo.svg" name="Flyway" />
+        @for (backendAndData of myTechStack.backendAndData; track $index) {
+          <app-tech-stack [name]="backendAndData.name" [imageSrc]="backendAndData.image" />
+        }
       </div>
     </div>
 
@@ -36,27 +31,12 @@
     >
       <h3 class="text-lg font-medium text-foreground sm:pt-3">Tools &amp; Integrations</h3>
       <div class="flex flex-wrap gap-x-2 gap-y-1">
-        <app-tech-stack imageSrc="/tech-stack/tools-and-Integrations/git-logo.svg" name="Git" />
-        <app-tech-stack
-          imageSrc="/tech-stack/tools-and-Integrations/docker-logo.svg"
-          name="Docker"
-        />
-        <app-tech-stack
-          imageSrc="/tech-stack/tools-and-Integrations/postman-logo.svg"
-          name="Postman"
-        />
-        <app-tech-stack
-          imageSrc="/tech-stack/tools-and-Integrations/ng-openapi-logo.svg"
-          name="ng-openapi"
-        />
-        <app-tech-stack
-          imageSrc="/tech-stack/tools-and-Integrations/chatgpt-logo.svg"
-          name="ChatGPT"
-        />
-        <app-tech-stack
-          imageSrc="/tech-stack/tools-and-Integrations/claude-logo.svg"
-          name="Claude"
-        />
+        @for (toolsAndIntegration of myTechStack.toolsAndIntegration; track $index) {
+          <app-tech-stack
+            [name]="toolsAndIntegration.name"
+            [imageSrc]="toolsAndIntegration.image"
+          />
+        }
       </div>
     </div>
   </div>

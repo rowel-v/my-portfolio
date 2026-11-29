@@ -7,7 +7,6 @@ import { ContactMe } from './features/content/contact-me/contact-me';
 import { Footer } from './features/footer/footer';
 import { BackToTop } from './features/content/back-to-top/back-to-top';
 import { ScrollReveal } from './shared/scroll-reveal/scroll-reveal';
-import { ProjectShowcaseCard } from './features/content/my-project/project-showcase-card/project-showcase-card';
 
 @Component({
   selector: 'app-root',
